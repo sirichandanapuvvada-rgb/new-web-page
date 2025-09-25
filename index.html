@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trademark Application Form</title>
+</head>
+<body>
+  <h2>Trademark Application</h2>
+  <form id="trademarkForm">
+    <label>Brand Name:</label><br>
+    <input type="text" name="brandName" required><br><br>
+
+    <label>Owner Name:</label><br>
+    <input type="text" name="ownerName" required><br><br>
+
+    <label>Description of Trademark:</label><br>
+    <textarea name="description" required></textarea><br><br>
+
+    <button type="submit">Submit Application</button>
+  </form>
+
+  <script>
+    document.getElementById("trademarkForm").addEventListener("submit", function(event){
+      event.preventDefault();
+      alert("Trademark application submitted!");
+      // You could send this to a server using fetch/AJAX here
+    });
+  </script>
+</body>
+</html>
